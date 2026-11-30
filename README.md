@@ -41,7 +41,6 @@
 * MATH 33A: Linear Algebra and Applications
 * MATH 33B: Differential Equations
 * MATH 61: Introduction to Discrete Structures
-* STATS 10: Introduction to Statistical Reasoning
 * STATS 20: Introduction to Statistical Programming with R
 * PHYSICS 1B: Oscillations, Waves, Electric and Magnetic Fields
 * PHYSICS 1C: Electrodynamics, Optics, and Special Relativity
@@ -54,3 +53,4 @@
 * HIST 3A: Introduction to History of Science: Renaissance to 1800
 * SCAND 50: Introduction to Scandinavian Literature and Culture
 * SCAND 60: Introduction to Nordic Cinema
+* STATS 10: Introduction to Statistical Reasoning
