@@ -1,5 +1,7 @@
 # Classes I took at UCLA
 
+Please see [classes.csv](classes.csv) for details.
+
 ## Computer Science
 
 * COM SCI 111: Operating Systems Principles
