@@ -1,38 +1,38 @@
-Course Number,Official Title,Department,Units,Term,Notes
-COM SCI 111,Operating Systems Principles,Computer Science,5,Winter 2026,
-COM SCI 118,Computer Network Fundamentals,Computer Science,4,Fall 2026,
-COM SCI 131,Programming Languages,Computer Science,4,Fall 2026,
-COM SCI 144,Web Applications,Computer Science,4,Spring 2026,
-COM SCI M146,Introduction to Machine Learning,Computer Science,4,Winter 2026,
-COM SCI M152A,Introductory Digital Design Laboratory,Computer Science,2,Fall 2025,
-COM SCI 162,Natural Language Processing,Computer Science,4,Spring 2026,
-COM SCI 163,Deep Learning for Computer Vision,Computer Science,4,Fall 2026,
-COM SCI 180,Introduction to Algorithms and Complexity,Computer Science,4,Summer 2025,
-COM SCI 188,Artificial Intelligence for Human Interaction,Computer Science,4,Spring 2026,Also known as Human-AI Interaction; Taken in Spring 2026
-EC ENGR C147A,Neural Networks and Deep Learning,Electrical and Computer Engineering,4,Fall 2026,
-MATH 110A,Algebra,Mathematics,4,Fall 2026,Also known as Ring Theory
-MATH 115A,Linear Algebra,Mathematics,5,Winter 2026,Also known as Abstract Linear Algebra
-MATH 131A,Analysis,Mathematics,4,Spring 2026,Also known as Real Analysis
-MATH 170S,Introduction to Probability and Statistics 2: Statistics,Mathematics,4,Fall 2026,Also known as Mathematical Statistics
-MATH 180,Graph Theory,Mathematics,4,Winter 2026,
-STATS 100A,Introduction to Probability,Statistics,4,Fall 2025,
-COM SCI 31,Introduction to Computer Science I,Computer Science,4,Fall 2024,
-COM SCI 32,Introduction to Computer Science II,Computer Science,4,Winter 2025,Also known as Data Structures and Algorithms
-COM SCI 33,Introduction to Computer Organization,Computer Science,5,Fall 2025,
-COM SCI 35L,Software Construction,Computer Science,4,Spring 2025,
-COM SCI M51A,Logic Design of Digital Systems,Computer Science,4,Summer 2025,
-MATH 32A,Calculus of Several Variables,Mathematics,4,Fall 2024,Covers differentiation
-MATH 32B,Calculus of Several Variables,Mathematics,4,Spring 2025,Covers integration
-MATH 33A,Linear Algebra and Applications,Mathematics,4,Winter 2025,
-MATH 33B,Differential Equations,Mathematics,4,Winter 2025,
-MATH 61,Introduction to Discrete Structures,Mathematics,4,Winter 2025,
-STATS 20,Introduction to Statistical Programming with R,Statistics,4,Summer 2026,
-PHYSICS 1B,"Physics for Scientists and Engineers: Oscillations, Waves, Electric and Magnetic Fields",Physics,5,Spring 2025,
-PHYSICS 1C,"Physics for Scientists and Engineers: Electrodynamics, Optics, and Special Relativity",Physics,5,Fall 2025,
-PHYSICS 4AL,Physics Laboratory for Scientists and Engineers: Mechanics,Physics,2,Spring 2025,
-COM SCI 1,Freshman Computer Science Seminar,Computer Science,1,Fall 2024,
-EDUC 10,Introduction to Educational Issues and Scholarship,Education,5,Spring 2026,
-HIST 3A,History of Science: Renaissance to 1800,History,5,Fall 2024,
-SCAND 50,Introduction to Scandinavian Literatures and Cultures,Scandinavian,5,Summer 2026,
-SCAND 60,Introduction to Nordic Cinema,Scandinavian,5,Summer 2026,
-STATS 10,Introduction to Statistical Reasoning,Statistics,5,Fall 2025,
+Course Number,Official Title,Department,Units,Quarter,Year,Notes
+COM SCI 111,Operating Systems Principles,Computer Science,5,Winter,2026,
+COM SCI 118,Computer Network Fundamentals,Computer Science,4,Fall,2026,
+COM SCI 131,Programming Languages,Computer Science,4,Fall,2026,
+COM SCI 144,Web Applications,Computer Science,4,Spring,2026,
+COM SCI M146,Introduction to Machine Learning,Computer Science,4,Winter,2026,
+COM SCI M152A,Introductory Digital Design Laboratory,Computer Science,2,Fall,2025,
+COM SCI 162,Natural Language Processing,Computer Science,4,Spring,2026,
+COM SCI 163,Deep Learning for Computer Vision,Computer Science,4,Fall,2026,
+COM SCI 180,Introduction to Algorithms and Complexity,Computer Science,4,Summer,2025,
+COM SCI 188,Artificial Intelligence for Human Interaction,Computer Science,4,Spring,2026,Also known as Human-AI Interaction; Taken in Spring 2026
+EC ENGR C147A,Neural Networks and Deep Learning,Electrical and Computer Engineering,4,Fall,2026,
+MATH 110A,Algebra,Mathematics,4,Fall,2026,Also known as Ring Theory
+MATH 115A,Linear Algebra,Mathematics,5,Winter,2026,Also known as Abstract Linear Algebra
+MATH 131A,Analysis,Mathematics,4,Spring,2026,Also known as Real Analysis
+MATH 170S,Introduction to Probability and Statistics 2: Statistics,Mathematics,4,Fall,2026,Also known as Mathematical Statistics
+MATH 180,Graph Theory,Mathematics,4,Winter,2026,
+STATS 100A,Introduction to Probability,Statistics,4,Fall,2025,
+COM SCI 31,Introduction to Computer Science I,Computer Science,4,Fall,2024,
+COM SCI 32,Introduction to Computer Science II,Computer Science,4,Winter,2025,Also known as Data Structures and Algorithms
+COM SCI 33,Introduction to Computer Organization,Computer Science,5,Fall,2025,
+COM SCI 35L,Software Construction,Computer Science,4,Spring,2025,
+COM SCI M51A,Logic Design of Digital Systems,Computer Science,4,Summer,2025,
+MATH 32A,Calculus of Several Variables,Mathematics,4,Fall,2024,Covers differentiation
+MATH 32B,Calculus of Several Variables,Mathematics,4,Spring,2025,Covers integration
+MATH 33A,Linear Algebra and Applications,Mathematics,4,Winter,2025,
+MATH 33B,Differential Equations,Mathematics,4,Winter,2025,
+MATH 61,Introduction to Discrete Structures,Mathematics,4,Winter,2025,
+STATS 20,Introduction to Statistical Programming with R,Statistics,4,Summer,2026,
+PHYSICS 1B,"Physics for Scientists and Engineers: Oscillations, Waves, Electric and Magnetic Fields",Physics,5,Spring,2025,
+PHYSICS 1C,"Physics for Scientists and Engineers: Electrodynamics, Optics, and Special Relativity",Physics,5,Fall,2025,
+PHYSICS 4AL,Physics Laboratory for Scientists and Engineers: Mechanics,Physics,2,Spring,2025,
+COM SCI 1,Freshman Computer Science Seminar,Computer Science,1,Fall,2024,
+EDUC 10,Introduction to Educational Issues and Scholarship,Education,5,Spring,2026,
+HIST 3A,History of Science: Renaissance to 1800,History,5,Fall,2024,
+SCAND 50,Introduction to Scandinavian Literatures and Cultures,Scandinavian,5,Summer,2026,
+SCAND 60,Introduction to Nordic Cinema,Scandinavian,5,Summer,2026,
+STATS 10,Introduction to Statistical Reasoning,Statistics,5,Fall,2025,
